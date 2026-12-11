@@ -4,7 +4,7 @@ from flask import Flask, request, jsonify
 app = Flask(__name__)
 
 TOKEN = os.environ.get("WHATSAPP_TOKEN")  # <-- paste your AQ... token in Environment Variables, NOT here
-PHONE_ID = "1512147638650044"
+PHONE_ID = "1526880577167916"
 VERIFY_TOKEN = "mgn123"
 
 def send(to, text):
